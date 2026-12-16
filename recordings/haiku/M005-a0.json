@@ -1,0 +1,26 @@
+{
+ "attempt": 0,
+ "cost_usd": 0.00065925,
+ "key": "6bcc30e8cad60e87",
+ "mail": "M005",
+ "model": "haiku",
+ "output": {
+  "intent": "order",
+  "items": [
+   {
+    "product_id": "P-500",
+    "quantity": 6
+   },
+   {
+    "product_id": "P-100",
+    "quantity": 4
+   }
+  ],
+  "reference": "PO-200-9860",
+  "reply_body": "Moin Herr Huber,\n\nvielen Dank für Ihre Bestellung PO-200-9860. Wir haben sie unter der Auftragsnummer {order_id} erfasst:\n\n- 6 x Kaeltemittel R290, 5 kg (P-500)\n- 4 x Kupferrohr 15 mm, 5 m Stange (P-100)\n\nDie Lieferung erfolgt wie gewünscht an die bekannte Adresse: Schaltwerkstrasse 11, 81249 München.\n\nBitte geben Sie uns kurz Bescheid, falls das Kupferrohr „15x1“ eine andere Ausführung als die Standard-Stange 15 mm (5 m) meint, dann passen wir die Position an.\n\nViele Grüße\nIhr Auftragsteam"
+ },
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "wall_s": 4.79
+}

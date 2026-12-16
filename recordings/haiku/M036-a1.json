@@ -1,0 +1,26 @@
+{
+ "attempt": 1,
+ "cost_usd": 0.00055126,
+ "key": "bfc0c93ae81285df",
+ "mail": "M036",
+ "model": "haiku",
+ "output": {
+  "intent": "order",
+  "items": [
+   {
+    "product_id": "P-110",
+    "quantity": 100
+   },
+   {
+    "product_id": "P-200",
+    "quantity": 80
+   }
+  ],
+  "reference": "PO-300-7651",
+  "reply_body": "Guten Tag Herr Yilmaz,\n\nvielen Dank für Ihre Bestellung PO-300-7651. Wir haben sie wie folgt erfasst:\n\n- 100 Stück Kupferrohr 22 mm, 5 m Stange (Art.-Nr. P-110)\n- 80 Packungen Pressfitting Bogen 90 Grad 15 mm, 10er Pack (Art.-Nr. P-200), entspricht 800 Bogen\n\nIhre Bestellnummer im ERP-System lautet {order_id}. Die Lieferung erfolgt wie gewünscht an die bekannte Adresse: Am Rohrlager 23, 51149 Köln.\n\nFalls die Menge bei den Pressbogen anders gemeint war (80 Einzelstücke statt 80 Packungen), melden Sie sich bitte kurz bei uns.\n\nMit freundlichen Grüßen\nIhr Auftragsteam"
+ },
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "wall_s": 5.26
+}

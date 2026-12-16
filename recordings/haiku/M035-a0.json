@@ -1,0 +1,30 @@
+{
+ "attempt": 0,
+ "cost_usd": 0.0006505500000000001,
+ "key": "44103405509b883f",
+ "mail": "M035",
+ "model": "haiku",
+ "output": {
+  "intent": "order",
+  "items": [
+   {
+    "product_id": "P-300",
+    "quantity": 60
+   },
+   {
+    "product_id": "P-600",
+    "quantity": 50
+   },
+   {
+    "product_id": "P-110",
+    "quantity": 40
+   }
+  ],
+  "reference": "PO-500-7636",
+  "reply_body": "Sehr geehrte Damen und Herren,\n\nvielen Dank für Ihre Bestellung PO-500-7636. Wir bestätigen folgende Positionen:\n\n- 60 x Isolierschlauch 22 mm, 2 m (Artikelnummer P-300)\n- 50 x Ausdehnungsgefäß 25 l (MAG 25 Liter, Artikelnummer P-600)\n- 40 x Kupferrohr 22 mm, 5 m Stange (Cu-Rohr 22x1, Artikelnummer P-110)\n\nIhre Bestellung wurde unter der Auftragsnummer {order_id} angelegt. Die Lieferung erfolgt wie gewünscht an die bekannte Lieferadresse Hafenstraße 31, 28217 Bremen.\n\nFalls die Position \"Isolierung 22 mm\" einen anderen Artikel als den Isolierschlauch 22 mm meinen sollte, teilen Sie uns dies bitte kurz mit.\n\nMit freundlichen Grüßen\nIhr Auftragsteam"
+ },
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "wall_s": 4.49
+}

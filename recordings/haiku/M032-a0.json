@@ -1,0 +1,17 @@
+{
+ "attempt": 0,
+ "cost_usd": 0.00049515,
+ "key": "711896e69d474640",
+ "mail": "M032",
+ "model": "haiku",
+ "output": {
+  "intent": "question",
+  "items": [],
+  "reference": "",
+  "reply_body": "Hallo Herr Yilmaz,\n\nvielen Dank für Ihre Anfrage. Der Isolierschlauch 22 mm (Artikel P-300, 2 m, 6,90 EUR je Stück) ist in unserem Katalog ohne Angabe der Wandstärke geführt. Ob es ihn zusätzlich mit 9 mm Wandstärke gibt, kann ich deshalb nicht sicher beantworten. Ein Kollege wird sich innerhalb eines Werktags bei Ihnen melden.\n\nMit freundlichen Grüßen\nIhr Auftragsteam"
+ },
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "wall_s": 3.69
+}

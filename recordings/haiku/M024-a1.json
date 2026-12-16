@@ -1,0 +1,26 @@
+{
+ "attempt": 1,
+ "cost_usd": 0.0005307500000000001,
+ "key": "b232bc1ee131d742",
+ "mail": "M024",
+ "model": "haiku",
+ "output": {
+  "intent": "order",
+  "items": [
+   {
+    "product_id": "P-240",
+    "quantity": 50
+   },
+   {
+    "product_id": "P-110",
+    "quantity": 50
+   }
+  ],
+  "reference": "PO-400-8346",
+  "reply_body": "Guten Tag Herr Jensen,\n\nvielen Dank für Ihre Bestellung PO-400-8346. Wir bestätigen folgende Positionen:\n\n- 50 x Kugelhahn DN25 Messing (Artikelnummer P-240)\n- 50 x Kupferrohr 22 mm, 5 m Stange (Artikelnummer P-110)\n\nIhre ERP-Bestellnummer lautet {order_id}. Die Lieferung erfolgt wie gewünscht an die bekannte Adresse: Werftkai 8, 24143 Kiel.\n\nMit freundlichen Grüßen\nIhr Auftragsteam"
+ },
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "wall_s": 3.57
+}

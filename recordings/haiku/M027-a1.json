@@ -1,0 +1,22 @@
+{
+ "attempt": 1,
+ "cost_usd": 0.00042607,
+ "key": "54075f8854ea755c",
+ "mail": "M027",
+ "model": "haiku",
+ "output": {
+  "intent": "order",
+  "items": [
+   {
+    "product_id": "P-200",
+    "quantity": 60
+   }
+  ],
+  "reference": "PO-500-9770",
+  "reply_body": "Sehr geehrte Damen und Herren,\n\nvielen Dank für Ihre Bestellung PO-500-9770. Wir bestätigen folgende Position:\n\n- 60 x P-200 Pressfitting Bogen 90 Grad 15 mm, 10er Pack (60 Packungen à 10 Stück)\n\nIhre Bestellnummer im ERP-System lautet {order_id}.\n\nDie Lieferung erfolgt wie gewünscht an die bekannte Adresse: Hafenstrasse 31, 28217 Bremen.\n\nBei Rückfragen erreichen Sie uns jederzeit.\n\nMit freundlichen Grüßen\nIhr Auftragsteam"
+ },
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "wall_s": 4.29
+}

@@ -1,0 +1,22 @@
+{
+ "attempt": 0,
+ "cost_usd": 0.00049285,
+ "key": "b33554c203f46c60",
+ "mail": "M034",
+ "model": "haiku",
+ "output": {
+  "intent": "order",
+  "items": [
+   {
+    "product_id": "P-400",
+    "quantity": 40
+   }
+  ],
+  "reference": "",
+  "reply_body": "Hallo Herr Huber,\n\nvielen Dank für Ihre Bestellung. Wir bestätigen folgende Position:\n\n- 40 x Umwaelzpumpe 25-60 (Artikel P-400)\n\nDie Lieferung erfolgt wie gewünscht an die bekannte Adresse: Schaltwerkstrasse 11, 81249 Muenchen.\n\nIhre Bestellnummer im ERP-System lautet: {order_id}\n\nBitte geben Sie diese Nummer bei Rückfragen an. Sollten Sie eine eigene Bestellnummer haben, teilen Sie uns diese gerne mit, damit wir sie zuordnen können.\n\nViele Grüße\nIhr Auftragsteam"
+ },
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "wall_s": 3.48
+}

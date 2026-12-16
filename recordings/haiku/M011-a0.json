@@ -1,0 +1,22 @@
+{
+ "attempt": 0,
+ "cost_usd": 0.00053025,
+ "key": "5f0c2aac11617a58",
+ "mail": "M011",
+ "model": "haiku",
+ "output": {
+  "intent": "order",
+  "items": [
+   {
+    "product_id": "P-200",
+    "quantity": 80
+   }
+  ],
+  "reference": "PO-400-3957",
+  "reply_body": "Hallo Herr Jensen,\n\nvielen Dank für Ihre Bestellung PO-400-3957. Wir bestätigen folgende Position:\n\n- 80 x Pressfitting Bogen 90 Grad 15 mm, 10er Pack (Artikel P-200)\n\nUnsere Bestellnummer lautet {order_id}. Die Lieferung erfolgt wie gewünscht an die bekannte Adresse: Werftkai 8, 24143 Kiel.\n\nMit freundlichen Grüßen\nIhr Auftragsteam"
+ },
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "wall_s": 3.66
+}

@@ -1,0 +1,30 @@
+{
+ "attempt": 0,
+ "cost_usd": 0.0006641500000000001,
+ "key": "23ab14154fcdafe8",
+ "mail": "M001",
+ "model": "haiku",
+ "output": {
+  "intent": "order",
+  "items": [
+   {
+    "product_id": "P-240",
+    "quantity": 2
+   },
+   {
+    "product_id": "P-300",
+    "quantity": 5
+   },
+   {
+    "product_id": "P-400",
+    "quantity": 2
+   }
+  ],
+  "reference": "PO-100-1834",
+  "reply_body": "Moin Frau Petersen,\n\nvielen Dank für Ihre Bestellung PO-100-1834. Wir bestätigen folgende Positionen:\n\n- 2 x Kugelhahn DN25 Messing (Art.-Nr. P-240). Entspricht 1 Zoll.\n- 5 x Isolierschlauch 22 mm, 2 m (Art.-Nr. P-300)\n- 2 x Umwälzpumpe 25-60 (Art.-Nr. P-400). Entspricht Heizungspumpe 25/60.\n\nUnsere Auftragsnummer lautet {order_id}. Die Lieferung erfolgt an die bekannte Adresse: Kuehlhausweg 4, 21107 Hamburg.\n\nMit freundlichen Grüßen\nIhr Auftragsteam"
+ },
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "wall_s": 4.82
+}

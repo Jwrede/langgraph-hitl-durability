@@ -1,0 +1,30 @@
+{
+ "attempt": 0,
+ "cost_usd": 0.00078115,
+ "key": "985886ec1ec5705e",
+ "mail": "M031",
+ "model": "haiku",
+ "output": {
+  "intent": "order",
+  "items": [
+   {
+    "product_id": "P-400",
+    "quantity": 40
+   },
+   {
+    "product_id": "P-110",
+    "quantity": 60
+   },
+   {
+    "product_id": "P-200",
+    "quantity": 80
+   }
+  ],
+  "reference": "PO-600-7971",
+  "reply_body": "Sehr geehrter Herr Rauch,\n\nvielen Dank für Ihre Bestellung PO-600-7971. Wir bestätigen folgende Positionen (Bestellnummer bei uns: {order_id}):\n\n- 40 x Umwälzpumpe 25-60 (Artikel P-400)\n- 60 x Kupferrohr 22 mm, 5 m Stange (Artikel P-110)\n- 80 x Pressfitting Bogen 90 Grad 15 mm, 10er Pack (Artikel P-200), entspricht 80 Packungen à 10 Stück\n\nBitte beachten Sie: Bei Pressfitting-Bögen wird nach 10er Packungen abgerechnet. Sollten Sie 80 Einzelstücke statt 80 Packungen gemeint haben, melden Sie sich bitte kurz bei uns, damit wir die Menge anpassen können.\n\nDie Lieferung erfolgt wie gewünscht an die bekannte Adresse: Schmiedgasse 2, 87435 Kempten.\n\nMit freundlichen Grüßen\nIhr Auftragsteam"
+ },
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "wall_s": 5.77
+}

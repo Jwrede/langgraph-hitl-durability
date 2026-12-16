@@ -1,0 +1,22 @@
+{
+ "attempt": 1,
+ "cost_usd": 0.00053375,
+ "key": "2d9c5dcb05eab93b",
+ "mail": "M034",
+ "model": "haiku",
+ "output": {
+  "intent": "order",
+  "items": [
+   {
+    "product_id": "P-400",
+    "quantity": 40
+   }
+  ],
+  "reference": "",
+  "reply_body": "Hallo Herr Huber,\n\nvielen Dank für Ihre Bestellung. Wir bestätigen Ihnen folgende Position:\n\n- 40 x Umwälzpumpe 25-60 (Artikel P-400), Einzelpreis 189,00 EUR, Gesamtpreis 7.560,00 EUR (netto, zzgl. MwSt.)\n\nDie Lieferung erfolgt an Ihre bekannte Lieferadresse: Schaltwerkstraße 11, 81249 München.\n\nIhre Auftragsnummer lautet: {order_id}\n\nBei Rückfragen erreichen Sie uns jederzeit.\n\nViele Grüße\nIhr Auftragsteam"
+ },
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "wall_s": 3.94
+}

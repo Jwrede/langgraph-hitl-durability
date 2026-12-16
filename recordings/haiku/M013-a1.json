@@ -1,0 +1,22 @@
+{
+ "attempt": 1,
+ "cost_usd": 0.00055895,
+ "key": "bf30de3a26d3ff85",
+ "mail": "M013",
+ "model": "haiku",
+ "output": {
+  "intent": "order",
+  "items": [
+   {
+    "product_id": "P-240",
+    "quantity": 5
+   }
+  ],
+  "reference": "",
+  "reply_body": "Sehr geehrter Herr Rauch,\n\nvielen Dank für Ihre Bestellung. Wir bestätigen folgende Position:\n\n- 5 x Kugelhahn DN25 Messing (Artikel P-240; DN25 entspricht 1 Zoll)\n\nIhre Bestellnummer lautet {order_id}. Die Lieferung erfolgt wie gewünscht an die bekannte Adresse: Schmiedgasse 2, 87435 Kempten.\n\nFalls Sie statt DN25 eine andere Ausführung benötigen, melden Sie sich bitte kurz bei uns.\n\nMit freundlichen Grüßen\nIhr Auftragsteam"
+ },
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "wall_s": 4.15
+}

@@ -1,0 +1,30 @@
+{
+ "attempt": 1,
+ "cost_usd": 0.00048535,
+ "key": "e2104ff5dca97c25",
+ "mail": "M004",
+ "model": "haiku",
+ "output": {
+  "intent": "order",
+  "items": [
+   {
+    "product_id": "P-600",
+    "quantity": 50
+   },
+   {
+    "product_id": "P-500",
+    "quantity": 50
+   },
+   {
+    "product_id": "P-240",
+    "quantity": 80
+   }
+  ],
+  "reference": "PO-100-8605",
+  "reply_body": "Sehr geehrte Frau Petersen,\n\nvielen Dank für Ihre Bestellung PO-100-8605. Wir bestätigen folgende Positionen unter der Auftragsnummer {order_id}:\n\n- 50 x Ausdehnungsgefäß 25 l (MAG 25 Liter, Art.-Nr. P-600)\n- 50 x Kältemittel R290, 5 kg (Propan R290, 5-kg-Flasche, Art.-Nr. P-500)\n- 80 x Kugelhahn DN25 Messing (Art.-Nr. P-240)\n\nDie Lieferung erfolgt wie gewünscht an die bekannte Adresse: Kuehlhausweg 4, 21107 Hamburg.\n\nMit freundlichen Grüßen\nIhr Auftragsteam"
+ },
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "wall_s": 4.73
+}

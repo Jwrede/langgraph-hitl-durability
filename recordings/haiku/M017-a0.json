@@ -1,0 +1,30 @@
+{
+ "attempt": 0,
+ "cost_usd": 0.0008187499999999999,
+ "key": "1ba4807aea79dd9a",
+ "mail": "M017",
+ "model": "haiku",
+ "output": {
+  "intent": "order",
+  "items": [
+   {
+    "product_id": "P-110",
+    "quantity": 50
+   },
+   {
+    "product_id": "P-600",
+    "quantity": 60
+   },
+   {
+    "product_id": "P-400",
+    "quantity": 50
+   }
+  ],
+  "reference": "",
+  "reply_body": "Sehr geehrte Damen und Herren,\n\nvielen Dank für Ihre Bestellung. Wir bestätigen folgende Positionen (Bestellnummer im ERP: {order_id}):\n\n- 50 x Kupferrohr 22 mm, 5 m Stange (Artikel P-110)\n- 60 x Ausdehnungsgefäß 25 l (Artikel P-600)\n- 50 x Umwälzpumpe 25-60 (Artikel P-400)\n\nDie Lieferung erfolgt an die bekannte Adresse: Kühlhausweg 4, 21107 Hamburg.\n\nBitte beachten Sie zwei Zuordnungen: Ihre Angabe „Cu-Rohr 22x1“ haben wir als Kupferrohr 22 mm in 5-m-Stangen übernommen. Die Pumpe „25-60 180 mm“ haben wir als Umwälzpumpe 25-60 erfasst, eine Ausführung mit 180 mm ist in unserem Sortiment nicht gesondert aufgeführt. Falls eine dieser Zuordnungen nicht stimmt, melden Sie sich bitte bei uns, bevor die Ware versandt wird.\n\nMit freundlichen Grüßen\nIhr Auftragsteam"
+ },
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "wall_s": 6.02
+}

@@ -1,0 +1,17 @@
+{
+ "attempt": 1,
+ "cost_usd": 0.00047525,
+ "key": "1fad62745a9707b1",
+ "mail": "M008",
+ "model": "haiku",
+ "output": {
+  "intent": "question",
+  "items": [],
+  "reference": "",
+  "reply_body": "Sehr geehrte Frau Lange,\n\nvielen Dank für Ihre Anfrage. Im aktuellen Katalog führen wir das Kältemittel R290 ausschließlich in 5-kg-Flaschen (Artikel P-500, 96,00 EUR pro Flasche). Eine Lieferung in 11-kg-Flaschen ist dort nicht aufgeführt. Ob wir diese Gebindegröße auf Anfrage beschaffen können, kann ich Ihnen nicht verbindlich sagen. Ein Kollege wird sich innerhalb eines Werktages bei Ihnen melden und Ihre Frage klären.\n\nMit freundlichen Grüßen\nIhr Auftragsteam"
+ },
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "wall_s": 3.41
+}

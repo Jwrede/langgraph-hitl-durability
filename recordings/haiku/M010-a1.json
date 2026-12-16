@@ -1,0 +1,22 @@
+{
+ "attempt": 1,
+ "cost_usd": 0.00050015,
+ "key": "93240a952da402d7",
+ "mail": "M010",
+ "model": "haiku",
+ "output": {
+  "intent": "order",
+  "items": [
+   {
+    "product_id": "P-100",
+    "quantity": 4
+   }
+  ],
+  "reference": "PO-100-7799",
+  "reply_body": "Sehr geehrte Damen und Herren,\n\nvielen Dank für Ihre Bestellung PO-100-7799. Wir bestätigen folgende Position:\n\n- 4 x Kupferrohr 15 mm, 5 m Stange (Artikel P-100)\n\nIhre Bestellung hat unsere Auftragsnummer {order_id}. Die Lieferung erfolgt wie gewünscht an die bekannte Adresse: Kuehlhausweg 4, 21107 Hamburg.\n\nMit freundlichen Grüßen\nIhr Auftragsteam"
+ },
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "wall_s": 3.62
+}

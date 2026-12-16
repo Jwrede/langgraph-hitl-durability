@@ -1,0 +1,26 @@
+{
+ "attempt": 1,
+ "cost_usd": 0.00080645,
+ "key": "4b46a460e98d470b",
+ "mail": "M023",
+ "model": "haiku",
+ "output": {
+  "intent": "order",
+  "items": [
+   {
+    "product_id": "P-600",
+    "quantity": 40
+   },
+   {
+    "product_id": "P-400",
+    "quantity": 60
+   }
+  ],
+  "reference": "",
+  "reply_body": "Sehr geehrte Frau Petersen,\n\nvielen Dank für Ihre Bestellung. Wir haben Ihre Bestellvorgang unter der Auftragsnummer {order_id} angelegt.\n\nBestätigte Positionen:\n- 40 x Ausdehnungsgefäß 25 l (Artikel P-600)\n- 60 x Umwälzpumpe 25-60 (Artikel P-400)\n\nDie Lieferung erfolgt wie gewünscht an die bekannte Adresse: Kühlhausweg 4, 21107 Hamburg.\n\nZu Ihrer Position \"80 x Kautschukisolierung 22 mm\": Diese Artikelbezeichnung finden wir in unserem Sortiment nicht eindeutig. Am ehesten käme unser Isolierschlauch 22 mm, 2 m (Artikel P-300) in Frage. Bitte teilen Sie uns mit, ob dies gemeint ist oder welches Produkt Sie benötigen. Ein Kollege wird sich innerhalb eines Werktags bei Ihnen melden, um diese Position zu klären. Bis dahin ist sie noch nicht in der Bestellung enthalten.\n\nMit freundlichen Grüßen\nIhr Team des Auftragsdesks"
+ },
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "wall_s": 6.21
+}

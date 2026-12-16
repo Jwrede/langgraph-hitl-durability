@@ -1,0 +1,22 @@
+{
+ "attempt": 0,
+ "cost_usd": 0.0004912499999999999,
+ "key": "02cf525d9d6d1674",
+ "mail": "M015",
+ "model": "haiku",
+ "output": {
+  "intent": "order",
+  "items": [
+   {
+    "product_id": "P-100",
+    "quantity": 5
+   }
+  ],
+  "reference": "PO-300-1915",
+  "reply_body": "Sehr geehrte Damen und Herren,\n\nvielen Dank für Ihre Bestellung PO-300-1915. Wir bestätigen folgende Position:\n\n- 5 x Kupferrohr 15 mm, 5 m Stange (Artikelnummer P-100)\n\nDie Lieferung erfolgt wie gewünscht an Ihre bekannte Adresse: Am Rohrlager 23, 51149 Köln.\n\nIhre Auftragsnummer bei uns lautet {order_id}. Bitte geben Sie diese Nummer bei Rückfragen an.\n\nMit freundlichen Grüßen\nIhr Auftragsteam"
+ },
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "wall_s": 3.85
+}

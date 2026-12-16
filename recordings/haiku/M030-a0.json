@@ -1,0 +1,26 @@
+{
+ "attempt": 0,
+ "cost_usd": 0.00055765,
+ "key": "7e93462ac55ed521",
+ "mail": "M030",
+ "model": "haiku",
+ "output": {
+  "intent": "order",
+  "items": [
+   {
+    "product_id": "P-600",
+    "quantity": 60
+   },
+   {
+    "product_id": "P-400",
+    "quantity": 80
+   }
+  ],
+  "reference": "PO-600-6923",
+  "reply_body": "Guten Tag Herr Rauch,\n\nvielen Dank für Ihre Bestellung PO-600-6923. Wir haben sie unter der Auftragsnummer {order_id} angelegt und bestätigen folgende Positionen:\n\n- 60 x Ausdehnungsgefäß 25 l (Artikelnummer P-600)\n- 80 x Umwälzpumpe 25-60 (Artikelnummer P-400)\n\nDie Lieferung erfolgt wie gewünscht an die bekannte Adresse: Schmiedgasse 2, 87435 Kempten.\n\nMit freundlichen Grüßen\nAuftragsabteilung"
+ },
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "wall_s": 3.8
+}

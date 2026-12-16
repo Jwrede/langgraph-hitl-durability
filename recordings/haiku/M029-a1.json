@@ -1,0 +1,30 @@
+{
+ "attempt": 1,
+ "cost_usd": 0.0005975500000000001,
+ "key": "7895def8a1376e0a",
+ "mail": "M029",
+ "model": "haiku",
+ "output": {
+  "intent": "order",
+  "items": [
+   {
+    "product_id": "P-110",
+    "quantity": 4
+   },
+   {
+    "product_id": "P-500",
+    "quantity": 6
+   },
+   {
+    "product_id": "P-600",
+    "quantity": 5
+   }
+  ],
+  "reference": "PO-400-6811",
+  "reply_body": "Guten Tag Herr Jensen,\n\nvielen Dank für Ihre Bestellung PO-400-6811. Wir haben sie unter der Auftragsnummer {order_id} erfasst. Folgende Positionen bestätigen wir:\n\n- 4 x Kupferrohr 22 mm, 5 m Stange (Artikel P-110)\n- 6 x Kältemittel R290, 5 kg (Artikel P-500)\n- 5 x Ausdehnungsgefäß 25 l (Artikel P-600)\n\nDie Lieferung erfolgt wie gewünscht an die bekannte Adresse: Ostsee Marine Service GmbH, Werftkai 8, 24143 Kiel.\n\nBei Rückfragen erreichen Sie uns jederzeit.\n\nMit freundlichen Grüßen\nIhr Auftragsteam"
+ },
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "wall_s": 4.09
+}

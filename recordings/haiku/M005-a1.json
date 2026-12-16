@@ -1,0 +1,26 @@
+{
+ "attempt": 1,
+ "cost_usd": 0.0009187499999999999,
+ "key": "aa510ea67aeb5755",
+ "mail": "M005",
+ "model": "haiku",
+ "output": {
+  "intent": "order",
+  "items": [
+   {
+    "product_id": "P-500",
+    "quantity": 6
+   },
+   {
+    "product_id": "P-100",
+    "quantity": 4
+   }
+  ],
+  "reference": "PO-200-9860",
+  "reply_body": "Guten Tag Herr Huber,\n\nvielen Dank für Ihre Bestellung PO-200-9860. Wir haben sie unter der Auftragsnummer {order_id} erfasst.\n\nBestätigte Positionen:\n- 6 x Kältemittel R290, 5 kg (Artikel P-500), à 96,00 EUR\n- 4 x Kupferrohr 15 mm, 5 m Stange (Artikel P-100), à 18,40 EUR\n\nDie Lieferung erfolgt wie gewünscht an die bekannte Adresse: Schaltwerkstraße 11, 81249 München.\n\nFalls die Position \"Cu-Rohr 15x1\" etwas anderes meinte als das Kupferrohr 15 mm, melden Sie sich bitte kurz bei uns.\n\nMit freundlichen Grüßen\nIhr Auftragsteam"
+ },
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "wall_s": 7.08
+}

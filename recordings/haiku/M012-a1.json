@@ -1,0 +1,17 @@
+{
+ "attempt": 1,
+ "cost_usd": 0.00033495000000000004,
+ "key": "ccbb431d3c1d2999",
+ "mail": "M012",
+ "model": "haiku",
+ "output": {
+  "intent": "question",
+  "items": [],
+  "reference": "",
+  "reply_body": "Guten Tag Herr Huber,\n\nvielen Dank für Ihre Anfrage. Zu der Adresse für Reklamationen kann ich Ihnen aus unseren Unterlagen leider keine verlässliche Auskunft geben. Ein Kollege wird sich innerhalb eines Werktags bei Ihnen melden und Ihnen die zuständige Adresse mitteilen.\n\nMit freundlichen Grüßen\nIhr Auftragsteam"
+ },
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "wall_s": 3.88
+}

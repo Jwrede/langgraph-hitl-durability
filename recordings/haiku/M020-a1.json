@@ -1,0 +1,17 @@
+{
+ "attempt": 1,
+ "cost_usd": 0.00056475,
+ "key": "71f6a4fe14f0076a",
+ "mail": "M020",
+ "model": "haiku",
+ "output": {
+  "intent": "question",
+  "items": [],
+  "reference": "",
+  "reply_body": "Hallo Frau Lange,\n\nvielen Dank für Ihre Anfrage. Der Listenpreis für Kupferrohr 22 mm, 5 m Stange, beträgt 27,90 EUR pro Stange (netto, zzgl. MwSt.).\n\nOb es bei einer Abnahme von 500 Stangen Staffelpreise gibt, kann ich Ihnen aus den vorliegenden Unterlagen nicht sagen. Ein Kollege aus unserem Vertrieb wird sich dazu innerhalb eines Werktags bei Ihnen melden.\n\nMit freundlichen Grüßen\nIhr Auftragsteam"
+ },
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "wall_s": 4.54
+}

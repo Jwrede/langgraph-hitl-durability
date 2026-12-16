@@ -1,0 +1,26 @@
+{
+ "attempt": 1,
+ "cost_usd": 0.00057893,
+ "key": "833609d67fbd9781",
+ "mail": "M019",
+ "model": "haiku",
+ "output": {
+  "intent": "order",
+  "items": [
+   {
+    "product_id": "P-240",
+    "quantity": 100
+   },
+   {
+    "product_id": "P-200",
+    "quantity": 80
+   }
+  ],
+  "reference": "PO-600-5112",
+  "reply_body": "Sehr geehrter Herr Rauch,\n\nvielen Dank für Ihre Bestellung PO-600-5112. Wir bestätigen folgende Positionen:\n\n- 100 x Kugelhahn DN25 Messing (Artikel P-240)\n- 80 x Pressfitting Bogen 90 Grad 15 mm, 10er Pack (Artikel P-200), entspricht 80 Packungen à 10 Stück (insgesamt 800 Stück)\n\nDie Lieferung erfolgt an die bekannte Adresse: Schmiedgasse 2, 87435 Kempten.\n\nIhre ERP-Auftragsnummer lautet: {order_id}\n\nBitte geben Sie diese Nummer bei Rückfragen an. Sollten die Mengen für den Pressbogen nicht wie beschrieben gemeint sein (80 Einzelstück statt 80 Packungen), melden Sie sich bitte kurz bei uns.\n\nMit freundlichen Grüßen\nIhr Auftragsteam"
+ },
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "wall_s": 5.68
+}

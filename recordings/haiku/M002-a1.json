@@ -1,0 +1,26 @@
+{
+ "attempt": 1,
+ "cost_usd": 0.0005728500000000001,
+ "key": "3b12a0b9d6b2edb5",
+ "mail": "M002",
+ "model": "haiku",
+ "output": {
+  "intent": "order",
+  "items": [
+   {
+    "product_id": "P-600",
+    "quantity": 80
+   },
+   {
+    "product_id": "P-110",
+    "quantity": 80
+   }
+  ],
+  "reference": "PO-300-4545",
+  "reply_body": "Sehr geehrter Herr Yilmaz,\n\nvielen Dank für Ihre Bestellung PO-300-4545. Wir haben sie wie folgt erfasst:\n\n- 80 x Ausdehnungsgefäß 25 l (Artikel P-600)\n- 80 x Kupferrohr 22 mm, 5 m Stange (Artikel P-110)\n\nIhre Bestellnummer im ERP-System lautet {order_id}. Die Lieferung erfolgt wie gewünscht an die bekannte Adresse: Am Rohrlager 23, 51149 Köln.\n\nMit freundlichen Grüßen\nIhr Auftragsteam"
+ },
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "wall_s": 4.63
+}

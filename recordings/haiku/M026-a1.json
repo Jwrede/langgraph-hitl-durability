@@ -1,0 +1,26 @@
+{
+ "attempt": 1,
+ "cost_usd": 0.0005478500000000001,
+ "key": "ff97d7cca5023123",
+ "mail": "M026",
+ "model": "haiku",
+ "output": {
+  "intent": "order",
+  "items": [
+   {
+    "product_id": "P-400",
+    "quantity": 100
+   },
+   {
+    "product_id": "P-110",
+    "quantity": 100
+   }
+  ],
+  "reference": "PO-300-7821",
+  "reply_body": "Sehr geehrter Herr Yilmaz,\n\nvielen Dank für Ihre Bestellung PO-300-7821. Wir bestätigen folgende Positionen:\n\n- 100 x Umwälzpumpe 25-60 (P-400)\n- 100 x Kupferrohr 22 mm, 5 m Stange (P-110)\n\nIhre Bestellung hat die ERP-Auftragsnummer {order_id}. Die Lieferung erfolgt wie gewünscht an Ihre bekannte Adresse: Am Rohrlager 23, 51149 Köln.\n\nMit freundlichen Grüßen\nIhr Auftragsteam"
+ },
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "wall_s": 3.89
+}

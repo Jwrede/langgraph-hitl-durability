@@ -1,0 +1,30 @@
+{
+ "attempt": 1,
+ "cost_usd": 0.0006243500000000001,
+ "key": "c18a5cd16701173e",
+ "mail": "M021",
+ "model": "haiku",
+ "output": {
+  "intent": "order",
+  "items": [
+   {
+    "product_id": "P-200",
+    "quantity": 5
+   },
+   {
+    "product_id": "P-300",
+    "quantity": 2
+   },
+   {
+    "product_id": "P-500",
+    "quantity": 10
+   }
+  ],
+  "reference": "PO-500-1159",
+  "reply_body": "Guten Tag Frau Lange,\n\nvielen Dank für Ihre Bestellung PO-500-1159. Wir haben sie unter der Auftragsnummer {order_id} erfasst.\n\nBestätigte Positionen:\n- 5 x Pressfitting Bogen 90 Grad 15 mm, 10er Pack (P-200)\n- 2 x Isolierschlauch 22 mm, 2 m (P-300)\n- 10 x Kältemittel R290, 5 kg Flasche (P-500)\n\nDie Lieferung erfolgt wie gewünscht an die bekannte Adresse: Hafenstrasse 31, 28217 Bremen.\n\nBei Rückfragen melden Sie sich gern.\n\nMit freundlichen Grüßen\nIhr Auftragsteam"
+ },
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "wall_s": 4.34
+}

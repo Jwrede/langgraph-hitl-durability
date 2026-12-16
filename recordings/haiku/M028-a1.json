@@ -1,0 +1,22 @@
+{
+ "attempt": 1,
+ "cost_usd": 0.00037179,
+ "key": "dc0cb038d8a034d1",
+ "mail": "M028",
+ "model": "haiku",
+ "output": {
+  "intent": "order",
+  "items": [
+   {
+    "product_id": "P-600",
+    "quantity": 40
+   }
+  ],
+  "reference": "PO-200-5629",
+  "reply_body": "Guten Tag Herr Huber,\n\nvielen Dank für Ihre Bestellung PO-200-5629. Wir bestätigen folgende Position:\n\n- 40 x Ausdehnungsgefäß 25 l (Artikel P-600)\n\nIhre Bestellnummer im ERP-System lautet {order_id}. Die Lieferung erfolgt wie gewünscht an die bekannte Adresse: Schaltwerkstraße 11, 81249 München.\n\nMit freundlichen Grüßen\nIhr Auftragsteam"
+ },
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "wall_s": 3.81
+}

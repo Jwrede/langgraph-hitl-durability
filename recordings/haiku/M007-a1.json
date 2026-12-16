@@ -1,0 +1,30 @@
+{
+ "attempt": 1,
+ "cost_usd": 0.0007778500000000001,
+ "key": "bc9fe3d9f7ee659f",
+ "mail": "M007",
+ "model": "haiku",
+ "output": {
+  "intent": "order",
+  "items": [
+   {
+    "product_id": "P-200",
+    "quantity": 12
+   },
+   {
+    "product_id": "P-400",
+    "quantity": 6
+   },
+   {
+    "product_id": "P-500",
+    "quantity": 4
+   }
+  ],
+  "reference": "PO-500-8546",
+  "reply_body": "Sehr geehrte Damen und Herren,\n\nvielen Dank für Ihre Bestellung PO-500-8546. Unsere ERP-Auftragsnummer lautet {order_id}.\n\nWir bestätigen folgende Positionen:\n\n- 12 x Pressfitting Bogen 90 Grad 15 mm, 10er Pack (Artikel P-200), entspricht 12 Packungen à 10 Stück\n- 6 x Umwälzpumpe 25-60 (Artikel P-400), entspricht Ihrer Heizungspumpe 25/60\n- 4 x Kältemittel R290, 5 kg (Artikel P-500), entspricht Ihrem Propan R290, 5-kg-Flasche\n\nDie Lieferung erfolgt wie gewünscht an Ihre bekannte Lieferadresse: Hafenstrasse 31, 28217 Bremen.\n\nFalls die Pressfittings als Einzelstücke statt als 10er Packungen gemeint waren, melden Sie sich bitte kurz bei uns, damit wir die Menge anpassen können.\n\nMit freundlichen Grüßen\nIhr Auftragsteam"
+ },
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "wall_s": 5.68
+}

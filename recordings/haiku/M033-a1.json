@@ -1,0 +1,17 @@
+{
+ "attempt": 1,
+ "cost_usd": 0.00029734,
+ "key": "b18c1b78e263d90d",
+ "mail": "M033",
+ "model": "haiku",
+ "output": {
+  "intent": "question",
+  "items": [],
+  "reference": "",
+  "reply_body": "Sehr geehrte Frau Lange,\n\nvielen Dank für Ihre Anfrage. Die genauen Öffnungszeiten für die Warenabholung am Freitag kann ich Ihnen aus den vorliegenden Unterlagen leider nicht verbindlich nennen. Ein Kollege wird sich innerhalb eines Werktags bei Ihnen mit der Auskunft melden.\n\nMit freundlichen Grüßen\nIhr Team vom Auftragsdienst"
+ },
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "wall_s": 3.29
+}

@@ -1,0 +1,30 @@
+{
+ "attempt": 1,
+ "cost_usd": 0.00044916000000000004,
+ "key": "5e3ef97c5d5afa33",
+ "mail": "M009",
+ "model": "haiku",
+ "output": {
+  "intent": "order",
+  "items": [
+   {
+    "product_id": "P-240",
+    "quantity": 80
+   },
+   {
+    "product_id": "P-400",
+    "quantity": 100
+   },
+   {
+    "product_id": "P-200",
+    "quantity": 80
+   }
+  ],
+  "reference": "PO-600-7462",
+  "reply_body": "Sehr geehrter Herr Rauch,\n\nvielen Dank für Ihre Bestellung PO-600-7462. Wir haben sie unter der Auftragsnummer {order_id} angelegt.\n\nBestätigte Positionen:\n- 80 x Kugelhahn DN25 Messing (P-240)\n- 100 x Umwälzpumpe 25-60 (P-400)\n- 80 x Pressfitting Bogen 90 Grad 15 mm, 10er Pack (P-200)\n\nDie Lieferung erfolgt wie gewünscht an die bekannte Adresse: Schmiedgasse 2, 87435 Kempten.\n\nBei Rückfragen melden Sie sich gerne jederzeit.\n\nMit freundlichen Grüßen\nIhr Auftragsteam"
+ },
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "wall_s": 4.12
+}

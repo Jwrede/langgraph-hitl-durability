@@ -1,0 +1,22 @@
+{
+ "attempt": 1,
+ "cost_usd": 0.00031596,
+ "key": "f68c5b26efc75662",
+ "mail": "M016",
+ "model": "haiku",
+ "output": {
+  "intent": "order",
+  "items": [
+   {
+    "product_id": "P-300",
+    "quantity": 60
+   }
+  ],
+  "reference": "",
+  "reply_body": "Guten Tag Herr Rauch,\n\nvielen Dank für Ihre Bestellung. Wir bestätigen folgenden Auftrag:\n\n- 60 x Isolierschlauch 22 mm, 2 m (Artikelnummer P-300)\n\nIhre Bestellnummer lautet {order_id}. Die Lieferung erfolgt wie gewünscht an die bekannte Adresse: Schmiedgasse 2, 87435 Kempten.\n\nMit freundlichen Grüßen\nIhr Auftragsteam"
+ },
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "wall_s": 3.31
+}

@@ -1,0 +1,26 @@
+{
+ "attempt": 1,
+ "cost_usd": 0.00052611,
+ "key": "df788eb43ce99186",
+ "mail": "M014",
+ "model": "haiku",
+ "output": {
+  "intent": "order",
+  "items": [
+   {
+    "product_id": "P-600",
+    "quantity": 80
+   },
+   {
+    "product_id": "P-500",
+    "quantity": 40
+   }
+  ],
+  "reference": "PO-400-1790",
+  "reply_body": "Moin Herr Jensen,\n\nvielen Dank für Ihre Bestellung PO-400-1790. Ihre Bestellung ist bei uns unter der Nummer {order_id} erfasst.\n\nWir bestätigen folgende Positionen:\n- 80 x Ausdehnungsgefäß 25 l (MAG 25 Liter), Artikelnummer P-600\n- 40 x Kältemittel R290, 5 kg Flasche, Artikelnummer P-500\n\nDie Lieferung erfolgt wie gewünscht an Ihre bekannte Adresse: Werftkai 8, 24143 Kiel.\n\nFalls die Flaschen-Bestellung sich auf eine andere Gebindegröße als 5 kg bezieht, melden Sie sich bitte kurz bei uns.\n\nMit freundlichen Grüßen\nIhr Auftragsteam"
+ },
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "wall_s": 4.99
+}
