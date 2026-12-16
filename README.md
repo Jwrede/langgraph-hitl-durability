@@ -239,7 +239,7 @@ lghd inflight-check --variant hardened       # threads that the current graph ca
 ```
 
 Tests: start CAP (`cd cap && PORT=14104 npx cds-serve`) and PostgreSQL, set `LGHD_ODATA_URL` and
-`LGHD_PG`, then `pytest`. CI runs them on Python 3.10 and 3.12 against a `postgres:16` service
+`LGHD_PG`, then `pytest`. CI runs them on Python 3.11 and 3.12 (LangGraph 1.3 needs 3.11 or newer) against a `postgres:16` service
 container and the CAP service, without an LLM.
 
 ## Example
